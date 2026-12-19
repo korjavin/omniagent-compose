@@ -32,7 +32,7 @@ services:
       - internal
 
   omnigent:
-    image: ghcr.io/korjavin/omnigent-server-vendor:latest
+    image: ghcr.io/korjavin/omnigent-server-vendor:d-f45399ca380d
     container_name: ${OMNIGENT_CONTAINER_NAME:-omnigent}
     restart: unless-stopped
     depends_on:
